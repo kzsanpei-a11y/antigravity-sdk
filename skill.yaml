@@ -1,0 +1,5 @@
+name: antigravity_sdk
+title: Antigravity SDK連携スキル
+description: Call Google Antigravity agent features through the official Python SDK and the Gemini API.
+category: Work and knowledge
+include_in_prompt: false
